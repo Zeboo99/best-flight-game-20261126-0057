@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Run — Flight Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div class="hud-box" id="hud-left">
+      <div class="hud-row"><span class="hud-label">ALT</span><span class="hud-value" id="hud-alt">0</span><span class="hud-unit">ft</span></div>
+      <div class="hud-row"><span class="hud-label">SPD</span><span class="hud-value" id="hud-spd">0</span><span class="hud-unit">kt</span></div>
+      <div class="hud-row"><span class="hud-label">HDG</span><span class="hud-value" id="hud-hdg">090</span><span class="hud-unit">&deg;</span></div>
+    </div>
+    <div class="hud-box" id="hud-right">
+      <div class="hud-row"><span class="hud-label">SCORE</span><span class="hud-value" id="hud-score">0</span></div>
+      <div class="hud-row"><span class="hud-label">RINGS</span><span class="hud-value" id="hud-rings">0/8</span></div>
+      <div class="hud-row"><span class="hud-label">TIME</span><span class="hud-value" id="hud-time">150</span><span class="hud-unit">s</span></div>
+    </div>
+    <div id="hud-view">CHASE VIEW</div>
+    <div id="hud-msg"></div>
+    <div id="reticle"></div>
+  </div>
+  <div id="overlay">
+    <h1>SKYLINE RUN</h1>
+    <p class="sub">Fly the course. Thread the rings. Beat the clock.</p>
+    <div class="controls">
+      <div><b>&uarr; / &darr;</b> pitch</div>
+      <div><b>&larr; / &rarr;</b> roll &amp; turn</div>
+      <div><b>W / S</b> throttle up / down</div>
+      <div><b>C</b> cockpit / chase camera</div>
+      <div><b>R</b> restart &nbsp; <b>P</b> pause</div>
+    </div>
+    <p class="goal">Take off from the runway, fly through all 8 rings for +100 each.<br>150 seconds on the clock. Good luck, pilot.</p>
+    <button id="start-btn">TAKE OFF</button>
+  </div>
+  <div id="gameover" class="hidden">
+    <h1 id="go-title">TIME UP</h1>
+    <p id="go-score">Score: 0</p>
+    <p id="go-rings">Rings: 0 / 8</p>
+    <button id="again-btn">FLY AGAIN</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

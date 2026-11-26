@@ -1,0 +1,26 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: #0b1e33; font-family: "Segoe UI", Arial, Helvetica, sans-serif; }
+#wrap { position: relative; width: 100vw; height: 100vh; }
+#game { display: block; width: 100vw; height: 100vh; }
+#hud { position: absolute; inset: 0; pointer-events: none; color: #eaf6ff; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
+.hud-box { position: absolute; top: 14px; background: rgba(4, 24, 44, .55); border: 1px solid rgba(140, 220, 255, .45); border-radius: 8px; padding: 8px 12px; min-width: 168px; }
+#hud-left { left: 14px; }
+#hud-right { right: 14px; text-align: right; }
+.hud-row { display: flex; justify-content: space-between; gap: 10px; line-height: 1.5; }
+.hud-label { font-size: 12px; letter-spacing: 2px; color: #8fd8ff; }
+.hud-value { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.hud-unit { font-size: 12px; color: #bfe6ff; align-self: center; }
+#hud-view { position: absolute; bottom: 14px; left: 14px; font-size: 12px; letter-spacing: 3px; color: #8fd8ff; background: rgba(4,24,44,.55); border: 1px solid rgba(140,220,255,.45); border-radius: 6px; padding: 6px 10px; }
+#hud-msg { position: absolute; top: 22%; left: 50%; transform: translateX(-50%); font-size: 30px; font-weight: 800; letter-spacing: 2px; color: #ffd75e; text-shadow: 0 2px 8px rgba(0,0,0,.8); opacity: 0; transition: opacity .2s; }
+#reticle { position: absolute; top: 50%; left: 50%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border: 2px solid rgba(234,246,255,.85); border-radius: 50%; }
+#reticle::after { content: ""; position: absolute; top: 50%; left: 50%; width: 4px; height: 4px; margin: -2px 0 0 -2px; background: #ffd75e; border-radius: 50%; }
+#overlay, #gameover { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: rgba(4, 18, 34, .72); color: #eaf6ff; text-align: center; z-index: 5; }
+#overlay h1, #gameover h1 { font-size: 54px; letter-spacing: 8px; color: #ffd75e; text-shadow: 0 3px 12px rgba(0,0,0,.8); }
+#overlay .sub { font-size: 18px; color: #bfe6ff; letter-spacing: 1px; }
+#overlay .controls { display: flex; flex-direction: column; gap: 6px; background: rgba(4,24,44,.6); border: 1px solid rgba(140,220,255,.4); border-radius: 10px; padding: 14px 22px; font-size: 15px; }
+#overlay .controls b { color: #8fd8ff; }
+#overlay .goal { font-size: 15px; line-height: 1.6; color: #dcefff; }
+#overlay button, #gameover button { pointer-events: auto; cursor: pointer; font-size: 20px; font-weight: 800; letter-spacing: 3px; color: #06233d; background: #ffd75e; border: none; border-radius: 10px; padding: 14px 34px; box-shadow: 0 4px 0 #b98f1d; }
+#overlay button:hover, #gameover button:hover { background: #ffe08a; }
+#gameover p { font-size: 22px; }
+.hidden { display: none !important; }
